@@ -10,11 +10,11 @@
     "format:check": "oxfmt --check 'portals/**/*.{ts,tsx,js,mjs}' 'authz/sdks/**/*.ts'"
   },
   "devDependencies": {
-    "graphql": "^17.0.2",
-    "oxfmt": "0.72.0",
-    "oxlint": "1.87.0",
-    "oxlint-tsgolint": "7.0.2004",
-    "typescript": "^7.0.2"
+    "graphql": "^17.1.0",
+    "oxfmt": "0.83.0",
+    "oxlint": "1.98.0",
+    "oxlint-tsgolint": "7.1.2000",
+    "typescript": "^7.1.2"
   },
   "pnpm": {
     "onlyBuiltDependencies": [],
